@@ -23,8 +23,11 @@ export default function Home() {
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-5 pb-24 pt-10 md:grid-cols-[1.05fr_0.95fr] md:px-8">
         <motion.div initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{duration:.75}} className="text-center md:text-left">
           <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.32em] text-[#e5c779] sm:text-xs">Fine Art · Islamic Calligraphy</p>
-          <h1 className="font-serif text-5xl leading-[1.12] text-[#fffaf0] sm:text-6xl lg:text-7xl">Seni yang<br/><span className="italic text-[#e5c779]">menghadirkan</span><br/>makna.</h1>
-          <p className="mx-auto mt-7 max-w-xl text-sm leading-8 text-white/65 sm:text-base md:mx-0">Karya kaligrafi Islami yang dirancang dengan perhatian pada keindahan, material, dan makna — untuk ruang yang ingin Anda isi dengan sesuatu yang lebih berarti.</p>
+    <h1 className="w-full max-w-full font-serif text-[clamp(2.25rem,9.5vw,3rem)] leading-[1.12] text-[#fffaf0] sm:text-6xl lg:text-7xl">
+    Seni yang<br/>
+    <span className="italic text-[#e5c779]">menghadirkan</span><br/>
+    makna.
+    </h1>          <p className="mx-auto mt-7 max-w-xl text-sm leading-8 text-white/65 sm:text-base md:mx-0">Karya kaligrafi Islami yang dirancang dengan perhatian pada keindahan, material, dan makna — untuk ruang yang ingin Anda isi dengan sesuatu yang lebih berarti.</p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row md:justify-start"><a href="#koleksi" className="inline-flex items-center justify-center gap-3 bg-[#d8bd78] px-7 py-4 text-[11px] font-bold tracking-[0.16em] text-[#10251d] hover:bg-[#f1dfaa]">JELAJAHI KOLEKSI <ArrowRight size={16}/></a><a href="#tentang" className="inline-flex items-center justify-center border border-white/25 px-7 py-4 text-[11px] tracking-[0.16em] text-white/85 hover:border-[#d8bd78] hover:text-[#e5c779]">KISAH KAMI</a></div>
         </motion.div>
         <motion.div initial={{opacity:0,scale:.97}} animate={{opacity:1,scale:1}} transition={{duration:.9,delay:.15}} className="relative mx-auto w-full max-w-[620px]">
