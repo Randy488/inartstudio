@@ -1,24 +1,13 @@
+import type { Metadata } from "next";
 import "./globals.css";
 
-export const metadata = {
-  title: 'InArtStudio',
-  description: 'Fine Art Islamic Calligraphy',
-}
+export const metadata: Metadata = {
+  title: { default: "InArtStudio | Fine Art Islamic Calligraphy", template: "%s | InArtStudio" },
+  description: "Karya seni kaligrafi Islami yang memadukan keindahan desain, kualitas, dan makna.",
+  metadataBase: new URL("https://inartstudio.vercel.app"),
+  openGraph: { title: "InArtStudio | Fine Art Islamic Calligraphy", description: "Karya seni kaligrafi Islami yang memadukan keindahan desain, kualitas, dan makna.", siteName: "InArtStudio", locale: "id_ID", type: "website" },
+};
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode
-}) {
-  return (
-    <html lang="en">
-      <head>
-        {/* TAILWIND VIA CDN - LANGSUNG JALAN TANPA KONFIGURASI */}
-        <script src="https://cdn.tailwindcss.com"></script>
-      </head>
-      <body className="bg-[#0a0a0a] text-[#f5f5f5] font-sans antialiased">
-        {children}
-      </body>
-    </html>
-  )
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return <html lang="id"><body>{children}</body></html>;
 }
