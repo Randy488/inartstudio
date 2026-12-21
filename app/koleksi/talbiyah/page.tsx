@@ -224,9 +224,13 @@ Terima kasih.`;
               Talbiyah
             </h1>
 
-            <p className="mt-5 font-serif text-xl italic text-[#e5c779]">
-              Labbaik Allahumma labbaik
-            </p>
+            {/* FULL TALBIYAH TRANSLITERATION */}
+            <div className="mt-5 space-y-2 font-serif text-lg italic leading-relaxed text-[#e5c779] sm:text-xl">
+              <p>Labbaika Allāhumma labbaik.</p>
+              <p>Labbaika lā syarīka laka labbaik.</p>
+              <p>Innal-ḥamda wan-ni‘mata laka wal-mulk.</p>
+              <p>Lā syarīka lak.</p>
+            </div>
 
             <div className="my-8 h-px bg-white/10" />
 
