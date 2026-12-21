@@ -136,7 +136,7 @@ export default function Home() {
             Hasbunallah
           </h3>
           <p className="mt-3 font-serif text-base italic text-[#987b3f]">
-            Hasbunallahu wa ni&apos;mal-wakil
+            Hasbunallah wa ni&apos;mal wakil.<br />Ni&apos;mal maula wa ni&apos;man nashir.
           </p>
           <p className="mt-4 flex-1 text-sm leading-7 text-[#52645a]">
             Karya tentang tawakal, keyakinan, dan keteguhan hati
